@@ -1,0 +1,362 @@
+body{
+  background: var(--color-blue-900);
+  color: white;
+
+}
+
+.settingsIcon{
+  display: block;
+  margin: 24px auto;
+}
+
+.settingsIcon:hover{
+  cursor: pointer;
+} 
+
+/*******Timer Setting ****/
+.timers{
+  margin: 36px auto;
+
+  width: 372px;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+
+.logo-wrapper svg{
+  fill:var(--color-blue-100);
+  
+  text-align: center;
+}
+
+hr{
+  color:var(--color-grey-400);
+}
+
+.timers{
+  width:372px;
+  height:63px;
+  padding:3px;
+  background-color: var(--color-blue-900);
+  border-radius:50%;
+  border:none;
+
+}
+
+.timers .btns{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;  
+  gap:2px;
+}
+.btns .timer-btn{
+  height:48px;
+  width: 120px;
+  background-color: var(--color-blue-900);
+  color: var(--color-blue-100);
+  border:none;
+  border-radius: 25px;
+}
+
+.btns .timer-btn:hover{
+  cursor: pointer;}
+
+.btns .timer-btn.active,
+ .btns .timer-btn.active:focus{
+  background-color: var(--main-color);
+  color: var(--color-blue-850);
+}
+
+
+
+/******* Clock *******/
+
+.clock{ 
+  margin: 10px auto;
+  width: 410px;
+height: 410px; 
+background: var(--color-gradient);
+border-radius: 50%;
+box-shadow: -18px -16px 28px 36px rgba(46,50,90, 0.35) ;
+
+ }
+
+.inner{ 
+  width: 366px;
+height: 366px; 
+background-color: var(--color-blue-900);
+border-radius: 50%;
+position: relative;
+top: 22px;
+left:22px;}
+
+.progress-bar{ 
+  width: 339px;
+height: 339px; 
+position: relative;
+left:14px;
+top:14px;
+border-radius: 50%;}
+#arc{
+stroke: var(--main-color);
+}
+#txt-time{
+  font: var(--font-preset-1-1);
+  font-family: var(--main-font), 'sans-serif';
+  letter-spacing: var(--font-preset-1-1-spacing);
+  fill: var(--main-color);
+ 
+}
+#txt-pause{
+  font: var(--font-preset-2-1);
+  font-family: var(--main-font), 'sans-serif';
+  letter-spacing: var(--font-preset-2-1-spacing);
+  fill: var(--main-color);
+}
+
+#txt-pause:hover{
+  cursor: pointer;
+}
+
+/******* Settings ******/
+.settings{
+  width: min(540px, 94%);
+  height:max(461px, fit-content );
+  margin: 32px auto;
+  background-color: white;
+  color: black;
+  border:none;
+  border-radius: 25px;
+  position: relative;
+  top:-500px;
+  z-index:5;
+}
+
+.settings-header{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.settings svg{
+  position: relative;
+  right:32px;
+}
+
+.settings svg:hover{
+  cursor: pointer;
+}
+
+.settings h2{
+  font: var(--font-preset-S-1);
+  font-family: var(--main-font), 'sans-serif';
+  letter-spacing: var(--font-preset-S-1-spacing);
+  text-align: left;
+  padding: 32px;
+  color: var(--color-blue-900);
+}
+
+.settings h3,
+.settings p
+{
+  margin-top: 32px;
+ 
+  text-transform: uppercase;
+  font: var(--font-preset-S-3);
+  font-family: var(--main-font), 'sans-serif';
+  letter-spacing: var(--font-preset-S-3-spacing);
+}
+
+.settings h3{
+   margin-left: 32px; 
+}
+
+.time-inputs-wrapper{
+  margin: 32px;
+  display:flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.time-input-wrp{
+  display: flex;
+  flex-direction: column;
+  gap:4px;
+  font: var(--font-preset-S-4);
+  letter-spacing: var(--font-preset-S-4-spacing);
+  color:var(--color-grey-400)
+}
+
+.time-input{
+  width:140px;
+  height: 48px;
+  background-color: var(--color-blue-50);
+  color: var(--color-blue-850);
+  border:none;
+  border-radius:3px;
+  font: var(--font-preset-S-3);
+  font-family: var(--main-font), 'sans-serif';
+  letter-spacing: var(--font-preset-S-3-spacing);
+  padding: 2px 12px;
+}
+.time-input:hover{
+  cursor: pointer;
+}
+
+.font-inputs-wrapper,
+ .color-inputs-wrapper{
+  margin: 32px;
+  display:flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--color-blue-100);
+ 
+}
+
+
+.font-btns,
+ .color-btns{
+  width:152px;
+  height:40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 16px;
+  padding-top:27px;
+}
+
+.font-select{
+  width:40px;
+  height:40px;
+  background-color: var(--color-blue-50);
+  color: var(--color-blue-850);
+  border: none;
+  border-radius: 50%;
+}
+
+.font-select:hover,
+ .font-select:focus,
+  .focus-select:active
+  {
+  background-color: var(--color-blue-850);
+  color: var(--color-blue-50);
+  border-radius: 50%;
+  font-weight: 400;
+  font-size: 20px;
+  padding:6px;
+}
+
+#font1-btn{
+  font-family: 'Kumbh Sans'
+}
+
+#font2-btn{
+  font-family: 'Roboto Slab'
+}
+
+#font3-btn{
+  font-family: 'Space Mono'
+}
+
+#font1-btn,
+  #font2-btn,
+    #font3-btn{
+   cursor: pointer;
+  }
+
+.color-input{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius: 50%;
+    ;
+  }
+
+
+
+#color1-button{
+  background-color: #70f3f8;
+  color: #70f3f8;
+}
+
+#color2-button{
+  background-color: #f87070;
+  color: #f87070;
+}
+
+#color3-button{
+  background-color: #d881f8;
+  color: #d881f8;
+}
+
+.color-input svg{
+  display: none;
+}
+
+.color-input:hover{
+  cursor: pointer;
+}
+
+.color-input:hover svg,
+.color-input:active svg,
+.color-input:focus svg{
+  display: block;
+  color:var(--color-blue-850);
+}
+
+.color-input svg{
+  position: relative;
+  top:0px;
+  left:14px;
+}
+
+.settings-save-btn{
+  width: 140px;
+  height: 53px;
+  border: none;
+  border-radius: 25px;
+  background-color: var(--main-color);
+  font: var(--text-preset-S-2-1);
+  font-family: var(--main-font);
+  color: white;
+
+  margin: 24px auto;
+  display: block;
+  position: relative;
+  top:24px;
+  
+}
+
+.settings-save-btn:hover{
+  cursor: pointer;
+}
+
+/****Accessibility Focus Styles *****/
+/* Keyboard focus styles */
+.settingsIcon:focus,
+.settings svg:focus {
+  outline: 2px solid var(--main-color);
+  outline-offset: 2px;
+}
+
+.timer-btn:focus {
+  outline: 2px solid var(--color-blue-100);
+  outline-offset: 2px;
+}
+
+.font-select:focus,
+.color-input:focus {
+  outline: 2px solid var(--main-color);
+  outline-offset: 2px;
+}
