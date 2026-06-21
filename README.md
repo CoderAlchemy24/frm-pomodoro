@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/CoderAlchemy24/frm-pomodoro.git](https://your-solution-url.com)
-- Live Site URL: [https://prismatic-mousse-52ff94.netlify.app/](https://your-live-site-url.com)
+- Solution URL: [https://github.com/CoderAlchemy24/frm-pomodoro.git](https://github.com/CoderAlchemy24/frm-pomodoro.git)
+- Live Site URL: [https://prismatic-mousse-52ff94.netlify.app/](https://prismatic-mousse-52ff94.netlify.app/)
 
 
 ### Built with
